@@ -232,8 +232,8 @@ export default function ContactForm() {
                   <option value="Servicio Residencial">
                     Servicio Residencial (viviendas, conjuntos)
                   </option>
-                  <option value="Servicio Industrial / Comercial">
-                    Servicio Industrial / Comercial (fábricas, oficinas, zonas francas)
+                  <option value="Servicio Empresarial / Comercial">
+                    Servicio Empresarial / Comercial (empresas, oficinas, zonas francas)
                   </option>
                 </select>
                 {errors.servicio && <p className="mt-1 text-xs text-red-500">{errors.servicio}</p>}

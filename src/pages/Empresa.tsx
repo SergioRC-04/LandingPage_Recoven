@@ -156,7 +156,7 @@ function Empresa() {
                     <FaQuoteLeft className="text-primary-green text-3xl opacity-30" />
                     <p className="mt-3 leading-relaxed text-gray-700 italic">
                       Nuestra misión es brindar el servicio de recolección a los ciudadanos del
-                      sector industrial, comercial, público y de la salud a través del desarrollo
+                      sector empresarial, comercial, público y de la salud a través del desarrollo
                       sostenible y sustentable, en el cual prestaremos de nuestros servicios
                       ambientales como parte fundamental al aprovechamiento en mercados en la
                       inclusión social, transformación, concientización, renovación y búsqueda de
@@ -406,17 +406,17 @@ function Empresa() {
 
               <div className="p-6">
                 <h3 className="text-xl font-bold text-white">
-                  Disposición Final de Residuos Industriales
+                  Disposición Final de Residuos Empresariales
                 </h3>
                 <p className="mt-3 text-sm leading-relaxed text-emerald-100/80">
                   Instalación especializada en la recepción, clasificación y disposición final de
-                  residuos industriales aprovechables, con capacidad para grandes volúmenes y
+                  residuos empresariales aprovechables, con capacidad para grandes volúmenes y
                   vehículos de carga pesada.
                 </p>
                 <ul className="mt-5 space-y-2.5 text-sm text-emerald-50">
                   <li className="flex items-center gap-2.5">
                     <FaCheck className="shrink-0 text-amber-400" />
-                    <span>Residuos industriales aprovechables</span>
+                    <span>Residuos empresariales aprovechables</span>
                   </li>
                   <li className="flex items-center gap-2.5">
                     <FaCheck className="shrink-0 text-amber-400" />

@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 import { Link } from "react-router-dom";
-import { FaHome, FaIndustry, FaLeaf, FaCertificate, FaArrowRight } from "react-icons/fa";
+import { FaHome, FaBuilding, FaLeaf, FaCertificate, FaArrowRight } from "react-icons/fa";
 import ClientsCarousel from "../components/public/ClientsCarousel";
 import ContactForm from "../components/public/ContactForm";
 import StatisticsSection from "../components/public/StatisticsSection";
@@ -42,7 +42,7 @@ function Home() {
           <div className="reveal max-w-2xl">
             <h2 className="text-4xl leading-tight font-extrabold text-white md:text-5xl lg:text-6xl">
               Recolección de residuos para
-              <span className="text-accent"> hogares e industrias</span>
+              <span className="text-accent"> hogares y empresas</span>
             </h2>
             <p className="mt-5 text-lg font-light text-gray-200">
               Ofrecemos servicio de recolección de residuos sólidos aprovechables y no
@@ -60,11 +60,11 @@ function Home() {
               </a>
               <a
                 href="#tipos-servicio"
-                onClick={() => setPreselect("Servicio Industrial / Comercial")}
+                onClick={() => setPreselect("Servicio Empresarial / Comercial")}
                 className="border-accent hover:bg-accent relative inline-flex items-center gap-2 rounded-full border-2 px-7 py-3 font-bold text-white shadow-lg transition hover:-translate-y-0.5 hover:text-gray-900 active:opacity-90"
-                data-service="Servicio Industrial / Comercial"
+                data-service="Servicio Empresarial / Comercial"
               >
-                <FaIndustry /> Servicio Industrial
+                <FaBuilding /> Servicio Empresarial
               </a>
             </div>
           </div>
@@ -183,22 +183,22 @@ function Home() {
               </a>
             </div>
             <div className="reveal border-accent rounded-[1.25rem] border-t-4 bg-white px-6 py-8 text-center shadow-md transition-all duration-250 hover:-translate-y-1 hover:shadow-2xl">
-              <FaIndustry className="mx-auto mb-4 text-5xl" style={{ color: "#e4b363" }} />
+              <FaBuilding className="mx-auto mb-4 text-5xl" style={{ color: "#e4b363" }} />
               <h3 className="mb-2 text-xl font-bold text-gray-800">
-                Servicio Industrial / Comercial
+                Servicio Empresarial / Comercial
               </h3>
               <p className="mb-6 text-sm text-gray-600">
-                Para fábricas, bodegas, centros comerciales, oficinas y zonas francas. Gestión de
+                Para empresas, bodegas, centros comerciales, oficinas y zonas francas. Gestión de
                 residuos aprovechables, no aprovechables y especiales.
               </p>
               <a
                 href="#contacto"
-                onClick={() => setPreselect("Servicio Industrial / Comercial")}
+                onClick={() => setPreselect("Servicio Empresarial / Comercial")}
                 className="relative block w-full rounded-xl px-6 py-3 font-bold text-white transition hover:opacity-90 active:opacity-90"
                 style={{ backgroundColor: "#e4b363" }}
-                data-service="Servicio Industrial / Comercial"
+                data-service="Servicio Empresarial / Comercial"
               >
-                Solicitar servicio industrial →
+                Solicitar servicio empresarial →
               </a>
             </div>
           </div>

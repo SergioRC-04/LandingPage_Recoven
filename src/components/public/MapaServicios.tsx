@@ -128,6 +128,13 @@ function formatearDias(diasFrecuencia: string): string {
   );
 }
 
+// Horario de la ruta ("19:00" y "20:00" → "De 19:00 a 20:00"). Los tipos de
+// microrruta sin horario obligatorio (corte de césped, poda) llegan en null.
+function formatearHorario(horaInicio: string | null, horaFin: string | null): string {
+  if (!horaInicio || !horaFin) return "—";
+  return `De ${horaInicio} a ${horaFin}`;
+}
+
 export default function MapaServicios() {
   const mapContainer = useRef<HTMLDivElement>(null);
   const mapRef = useRef<Map | null>(null);
@@ -137,7 +144,7 @@ export default function MapaServicios() {
   const [selectedBarrio, setSelectedBarrio] = useState<string>("");
   const [localidades, setLocalidades] = useState<Localidad[]>([]);
   const [barrios, setBarrios] = useState<Barrio[]>([]);
-  // Lista liviana para el panel de la derecha (nombre/días/distancia) — se
+  // Lista liviana para el panel de la derecha (nombre/días/horario) — se
   // llena con los mismos datos que ya se piden para la capa del mapa, con
   // el mismo filtro activo, no es una petición aparte.
   const [microrrutasList, setMicrorrutasList] = useState<MicrorrutaProperties[]>([]);
@@ -851,9 +858,7 @@ export default function MapaServicios() {
                       {formatearDias(mr.diasFrecuencia)}
                     </p>
                     <p className="mt-0.5 text-xs text-emerald-300/80">
-                      {mr.longitudKm != null
-                        ? `${parseFloat(String(mr.longitudKm)).toFixed(2)} km`
-                        : "—"}
+                      {formatearHorario(mr.horaInicio, mr.horaFin)}
                     </p>
                   </div>
                 ))

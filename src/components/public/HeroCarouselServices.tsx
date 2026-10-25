@@ -23,7 +23,7 @@ const slides = [
     icon: FaIndustry,
     title: "Gestión de Residuos Aprovechables",
     description:
-      "Recolección, clasificación y aprovechamiento de residuos reciclables del sector industrial, comercial y residencial, garantizando manejo responsable y trazabilidad ambiental.",
+      "Recolección, clasificación y aprovechamiento de residuos reciclables del sector empresarial, comercial y residencial, garantizando manejo responsable y trazabilidad ambiental.",
     serviceParam: "Gestión de Residuos Aprovechables",
   },
   {
@@ -74,7 +74,7 @@ export default function HeroCarouselServices() {
             Soluciones ambientales integrales para tu negocio y comunidad
           </p>
           <p className="hero-description mb-8 max-w-[85%] text-base leading-relaxed text-white/80">
-            Especialistas en gestión de residuos sólidos aprovechables para sector industrial,
+            Especialistas en gestión de residuos sólidos aprovechables para sector empresarial,
             comercial y residencial.
           </p>
           <a
