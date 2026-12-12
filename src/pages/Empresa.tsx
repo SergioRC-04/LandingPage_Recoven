@@ -516,7 +516,7 @@ function Empresa() {
             </span>
             <span className="hover:text-primary-green inline-flex items-center gap-2 rounded-full bg-gray-100 px-4 py-2 text-sm font-medium text-gray-700 transition hover:bg-green-100">
               <FaBalanceScale className="text-primary-green" />
-              Decreto 596 de 2016
+              Decreto 1381 de 2024
             </span>
             <span className="hover:text-primary-green inline-flex items-center gap-2 rounded-full bg-gray-100 px-4 py-2 text-sm font-medium text-gray-700 transition hover:bg-green-100">
               <FaLandmark className="text-primary-green" />
