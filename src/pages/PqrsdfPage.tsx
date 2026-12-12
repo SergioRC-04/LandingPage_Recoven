@@ -12,7 +12,14 @@ import {
   FaCopy,
   FaCheckCircle,
   FaTimes,
+  FaFilePdf,
 } from "react-icons/fa";
+
+// Archivos estáticos en public/documentos/ (fuera de /assets/, que nginx cachea un año)
+const CONTRATOS_CCU = [
+  { municipio: "Barranquilla", archivo: "/documentos/ccu-barranquilla.pdf" },
+  { municipio: "Puerto Colombia", archivo: "/documentos/ccu-puerto-colombia.pdf" },
+];
 
 export default function PqrsdfPage() {
   const [copied, setCopied] = useState(false);
@@ -108,6 +115,37 @@ export default function PqrsdfPage() {
                 Protección de Datos Personales (Habeas Data). Sus datos serán tratados con
                 confidencialidad y seguridad.
               </p>
+            </div>
+          </div>
+
+          {/* Contrato de Condiciones Uniformes (scroll-mt: deja libre el header fijo) */}
+          <div id="ccu" className="mt-12 scroll-mt-24">
+            <div className="reveal text-center">
+              <h3 className="text-xl font-bold text-gray-800 md:text-2xl">
+                Contrato de Condiciones Uniformes
+              </h3>
+              <p className="mx-auto mt-2 max-w-2xl text-gray-600">
+                Consulte el contrato que regula la prestación del servicio en su municipio.
+              </p>
+            </div>
+            <div className="mx-auto mt-6 grid max-w-3xl gap-6 sm:grid-cols-2">
+              {CONTRATOS_CCU.map((contrato) => (
+                <a
+                  key={contrato.municipio}
+                  href={contrato.archivo}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="reveal flex items-center gap-4 rounded-2xl border border-gray-200 bg-white p-6 shadow-sm transition hover:shadow-md"
+                >
+                  <FaFilePdf className="shrink-0 text-3xl text-emerald-600" />
+                  <span>
+                    <span className="block text-lg font-bold text-gray-800">
+                      {contrato.municipio}
+                    </span>
+                    <span className="block text-sm text-gray-600">Ver / descargar PDF</span>
+                  </span>
+                </a>
+              ))}
             </div>
           </div>
         </div>

@@ -58,6 +58,14 @@ function Footer() {
                 Contacto
               </Link>
             </li>
+            <li>
+              <Link
+                to="/soporte#ccu"
+                className="transition-colors duration-300 ease-in-out hover:text-green-900"
+              >
+                Contrato de Condiciones Uniformes
+              </Link>
+            </li>
           </ul>
         </div>
 
