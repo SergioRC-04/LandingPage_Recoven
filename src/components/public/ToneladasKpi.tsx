@@ -36,13 +36,16 @@ export default function ToneladasKpi() {
   return (
     // Mientras carga ocupa su espacio sin verse, para que el hero no salte
     <div
-      className={`w-full rounded-2xl border border-white/20 bg-white/10 p-6 text-center text-white shadow-lg backdrop-blur-sm transition-opacity duration-700 sm:w-72 lg:mx-auto lg:shrink-0 ${
+      className={`w-full rounded-2xl border border-white/20 bg-white/10 p-6 text-center text-white shadow-lg backdrop-blur-sm transition-opacity duration-700 sm:w-auto sm:min-w-72 lg:mx-auto lg:shrink-0 ${
         acumulado ? "opacity-100" : "invisible opacity-0"
       }`}
     >
       <FaRecycle className="text-accent mx-auto text-3xl" />
       <p className="text-accent mt-3 text-5xl font-extrabold">
-        {acumulado?.toneladas.toLocaleString("es-CO", { maximumFractionDigits: 1 }) ?? "0"}
+        {acumulado?.toneladas.toLocaleString("es-CO", {
+          minimumFractionDigits: 3,
+          maximumFractionDigits: 3,
+        }) ?? "0"}
       </p>
       <p className="mt-2 font-bold">Toneladas aprovechadas</p>
       <p className="text-sm text-gray-200">Acumulado desde {acumulado?.desde}</p>
