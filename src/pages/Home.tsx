@@ -4,6 +4,7 @@ import { FaHome, FaBuilding, FaLeaf, FaCertificate, FaArrowRight } from "react-i
 import ClientsCarousel from "../components/public/ClientsCarousel";
 import ContactForm from "../components/public/ContactForm";
 import StatisticsSection from "../components/public/StatisticsSection";
+import ToneladasKpi from "../components/public/ToneladasKpi";
 import { useServicePreselect } from "../hooks/useServicePreselect";
 
 function Home() {
@@ -38,8 +39,8 @@ function Home() {
             "linear-gradient(115deg, rgba(0, 0, 0, 0.65), rgba(0, 40, 20, 0.7)), url(/assets/img/hero-reciclaje.avif)",
         }}
       >
-        <div className="container mx-auto px-6 py-24 md:py-32 lg:py-40">
-          <div className="reveal max-w-2xl">
+        <div className="container mx-auto flex flex-col items-start gap-10 px-6 py-24 md:py-32 lg:flex-row lg:items-center lg:py-40">
+          <div className="reveal max-w-2xl lg:ml-8 xl:ml-16">
             <h2 className="text-4xl leading-tight font-extrabold text-white md:text-5xl lg:text-6xl">
               Recolección de residuos para
               <span className="text-accent"> hogares y empresas</span>
@@ -68,6 +69,7 @@ function Home() {
               </a>
             </div>
           </div>
+          <ToneladasKpi />
         </div>
       </section>
 
